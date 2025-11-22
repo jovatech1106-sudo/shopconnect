@@ -1,0 +1,8 @@
+services:
+
+type: web name: shopconnect env: python buildCommand: "pip install -r requirements.txt" startCommand: "gunicorn shopconnect.wsgi:application" plan: free envVars:
+
+key: DJANGO_SETTINGS_MODULE value: shopconnect.settings
+
+key: PYTHON_VERSION value: 3.10
+
